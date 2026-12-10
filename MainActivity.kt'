@@ -1,0 +1,13 @@
+'import androidx.compose.material3.*
+ import androidx.compose.runtime.치'
+@Composable
+fun ShriApp{}
+MaterialTheme({colorScheme =
+darkColorScheme{}
+Surface {         
+
+}
+Column(modifier = Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+Button(onClick = { /* AI कोर लॉजिक */ } ) {
+Text(text = "SHRI AI Core")
+}
